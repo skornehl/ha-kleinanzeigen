@@ -5,6 +5,7 @@
 [![Home Assistant 2026.1+](https://img.shields.io/badge/Home%20Assistant-2026.1%2B-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
 [![Checks](https://img.shields.io/github/actions/workflow/status/skornehl/ha-kleinanzeigen/validate.yml?branch=main&style=for-the-badge&label=checks)](https://github.com/skornehl/ha-kleinanzeigen/actions/workflows/validate.yml)
 [![License](https://img.shields.io/github/license/skornehl/ha-kleinanzeigen?style=for-the-badge&color=9333EA)](LICENSE)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/skornehl)
 
 Re-publish your own [kleinanzeigen.de](https://www.kleinanzeigen.de) ads as
 1:1 copies (text **and** images) with one button press, so they show up at
@@ -66,3 +67,7 @@ sidebar, solve the captcha in the browser shown there and press
 
 MIT for this repository. kleinanzeigen-bot itself (used as the add-on's
 base image, not included here) is AGPL-3.0.
+
+## Support
+
+If this saves you time, you can [buy me a coffee](https://buymeacoffee.com/skornehl).
